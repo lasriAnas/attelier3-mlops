@@ -39,7 +39,7 @@ df = pd.read_csv(TRAIN_PATH)
 df.drop(columns=['RowNumber', 'CustomerId', 'Surname'], inplace=True)
 
 ## Filtering using Age Feature using threshold
-df.drop(index=df[df['Age'] > 80].index.tolist(), axis=0, inplace=True)
+df.drop(index=df[df['Age'] > 80].index.tolist(), inplace=True)
 
 
 ## To features and target
